@@ -1,0 +1,23 @@
+<!doctype html><html lang="pl" class="dark"><head><meta charset="utf-8"><title>Messenger</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'"><link rel="stylesheet" href="ui.css">
+<style>
+#strip{height:30px;display:flex;-webkit-app-region:drag}
+#side{border-right:1px solid transparent}
+#rest{flex:1}
+section{position:absolute;inset:30px 0 0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 24px 60px}
+section.on{display:flex}
+img{width:104px;height:104px;margin-bottom:18px}
+h1{font-size:24px;letter-spacing:-.01em;margin-bottom:6px}
+p{color:var(--mut);max-width:38ch;margin-bottom:22px;text-wrap:balance}
+.link{border:0;background:none;color:var(--mut);margin-top:14px;padding:6px 10px;border-radius:8px}.link:hover{color:var(--tx)}
+.fine{font-size:12px;margin:22px 0 0}
+#loading img{animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(.94);opacity:.75}}
+@media(prefers-reduced-motion:reduce){#loading img{animation:none}}
+</style></head><body>
+<div id="strip"><div id="side"></div><div id="rest"></div></div>
+<section id="loading" aria-label="Wczytywanie"><img src="../assets/logo.png" alt=""></section>
+<section id="welcome"><img src="../assets/logo.png" alt=""><h1>Twoje czaty z Messengera</h1><p>Zaloguj się kontem Facebook, a&nbsp;Twoje czaty pojawią się w tym oknie.</p><button class="btn" data-run="login">Zaloguj się</button><p class="fine">Nieoficjalna aplikacja, niezwiązana z firmą Meta. Logujesz się na stronie Facebooka.</p></section>
+<section id="locked"><img src="../assets/logo.png" alt=""><h1>Czaty są zablokowane</h1><p id="note">Odblokuj je odciskiem palca.</p><button class="btn" data-run="unlock">Odblokuj przez Touch ID</button><button class="link" data-run="signOut">Wyloguj się</button></section>
+<section id="offline"><img src="../assets/logo.png" alt=""><h1>Brak połączenia</h1><p>Nie udało się wczytać czatów. Sprawdź internet i spróbuj ponownie.</p><button class="btn" data-run="retry">Spróbuj ponownie</button></section>
+<script src="shell.js"></script></body></html>

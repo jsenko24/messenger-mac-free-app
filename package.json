@@ -1,0 +1,20 @@
+{
+  "name": "messenger-mac-free-app",
+  "productName": "Messenger Mac Free App",
+  "version": "6.0.0",
+  "description": "Unofficial open source Mac app for Facebook Messenger chats",
+  "license": "MIT",
+  "private": true,
+  "repository": "github:jsenko24/messenger-mac-free-app",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/all.test.js && electron test/e2e.js",
+    "build": "sh scripts/build.sh",
+    "dmg": "sh scripts/dmg.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}

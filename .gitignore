@@ -1,0 +1,7 @@
+node_modules/
+dist/
+signing/
+.DS_Store
+*.keychain-db
+*.pem
+*.p12

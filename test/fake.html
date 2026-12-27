@@ -1,0 +1,19 @@
+<!doctype html><html lang="pl" class="__fb-light-mode"><head><meta charset="utf-8"><title>(1) Messenger</title><style>
+:root{--header-height:56px;--messenger-card-background:#fff}.__fb-dark-mode{--messenger-card-background:#222}
+body{margin:0;font:14px system-ui;background:#ddd}.__fb-dark-mode body{background:#111;color:#eee}
+[role=banner]{height:56px;background:blue;position:fixed;top:0;left:0;right:0}
+#app{margin-top:var(--header-height);height:calc(100vh - var(--header-height));display:flex}
+[role=navigation]{width:340px;background:var(--messenger-card-background)}[role=main]{flex:1;background:var(--messenger-card-background)}
+a{display:block;padding:10px;color:inherit}.u span{font-weight:700}
+</style></head><body><div role="banner"><a href="/">Facebook</a></div><div id="app"><div role="navigation"><input type="search" id="q"><a href="/messages/t/">Czaty</a><div id="list"></div><a id="prof" href="/jan.testowy">Profil</a><a id="new" href="/messages/new/">Nowa</a></div>
+<div role="main" style="position:relative"><button id="info" aria-label="Informacje o konwersacji" aria-expanded="true" style="position:absolute;top:5px;left:5px;z-index:2">i</button><div style="display:flex;height:100vh"><div id="card" style="margin:16px;border-radius:8px;background:#000;height:calc(100vh - 32px);flex:1"></div><div id="side" style="margin:0 0 0 16px;border-radius:8px;background:rgb(1,1,1);height:calc(100vh - 32px);width:300px">panel</div></div><a id="out" target="_blank" href="https://l.facebook.com/l.php?u=https%3A%2F%2Fexample.com%2Fa%3Ffbclid%3D1&h=z">link</a><div contenteditable="true" role="textbox">x</div></div></div>
+<script>
+const chats=[['1','Ala Testowa','hej',true],['2','Bartek Testowy','ok',false],['3','Celina Testowa','pa',false]];
+function draw(){list.innerHTML='';for(const [id,n,p,u] of chats){const a=document.createElement('a');a.href='/messages/t/'+id+'/';a.className=u?'u':'';a.innerHTML='<span dir="auto"><span>'+n+'</span></span><br><span dir="auto"><span>'+p+'</span></span><abbr aria-label="'+(window.ago||'kilka sekund temu')+'">t</abbr>'+(id===window.muted?'<svg><title>Wyciszono</title></svg>':'');if(location.pathname==='/messages/t/'+id+'/')a.setAttribute('aria-current','page');a.onclick=e=>{e.preventDefault();history.pushState(0,'',a.href);draw()};const r=document.createElement('div'),b=document.createElement('div');r.setAttribute('role','row');b.setAttribute('role','button');b.setAttribute('aria-label','Więcej opcji');b.textContent='…';b.onclick=()=>{const m=document.querySelector('[role=menu]');if(m)return m.remove();const n=document.createElement('div');n.setAttribute('role','menu');n.style.cssText='position:fixed;top:300px;left:400px;z-index:9;background:#333';n.innerHTML='<div><div role="menuitem"><svg></svg><span>Oznacz</span></div></div>';document.body.append(n)};r.append(a,b);list.append(r)}}
+draw();
+info.onclick=()=>{const on=info.getAttribute("aria-expanded")!=="true";info.setAttribute("aria-expanded",on);side.style.display=on?"":"none"};
+window.msg=(id,text)=>{const i=chats.findIndex(c=>c[0]===id),c=chats.splice(i,1)[0];c[2]=text;c[3]=true;chats.unshift(c);draw()};
+window.read=()=>{chats.forEach(c=>c[3]=false);draw()};
+window.ring=()=>{const d=document.createElement('div');d.setAttribute('role','dialog');d.id='ring';d.innerHTML='<h2>Ala Testowa</h2><p>dzwoni do Ciebie</p><button>Odrzuć</button><button>Odbierz</button>';document.body.append(d)};
+window.call=()=>{const w=window.open('about:blank','call','width=800,height=600');w.location.href='https://www.facebook.com/groupcall/ROOM:1/';window.w=w;return !!w};
+</script></body></html>
