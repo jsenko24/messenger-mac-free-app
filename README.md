@@ -1,53 +1,88 @@
-<p align="center"><img src="assets/icon.png" width="150" alt="Dwa dymki czatu na zielonym tle"></p>
-<h1 align="center">Messenger Mac Free App</h1>
-<p align="center">Czaty z Messengera we własnym oknie na Macu. Za darmo, z otwartym kodem.<br><i>Facebook Messenger chats in their own Mac window. Free and open source.</i></p>
-<p align="center"><b><a href="https://github.com/jsenko24/messenger-mac-free-app/releases/latest/download/Messenger-Mac-Free-App.dmg">⬇️ Pobierz na Maca / Download for Mac (.dmg)</a></b></p>
-<p align="center"><a href="#polski">🇵🇱 Polski</a> · <a href="#english">🇬🇧 English</a></p>
+<p align="center"><img src="docs/banner-pl.webp" width="100%" alt="Messenger Mac Free App. Twoje czaty we własnym oknie. Za darmo. Z otwartym kodem."></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-13%2B-0f4f48?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13 lub nowszy">
+  <img src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-0f4f48?style=for-the-badge" alt="Apple silicon i Intel">
+  <a href="https://github.com/jsenko24/messenger-mac-free-app/actions/workflows/release.yml"><img src="https://img.shields.io/badge/Instalator-buduje%20GitHub-0f4f48?style=for-the-badge&logo=githubactions&logoColor=white" alt="Instalator buduje GitHub"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencja-MIT-ffb454?style=for-the-badge" alt="Licencja MIT"></a>
+</p>
+
+<p align="center"><a href="https://github.com/jsenko24/messenger-mac-free-app/releases/latest/download/Messenger-Mac-Free-App.dmg"><img src="docs/button-pl.webp" width="320" alt="Pobierz na Maca"></a></p>
+
+<p align="center"><b>🇵🇱 Polski</b> · <a href="README.en.md">🇬🇧 English</a></p>
+
+<p align="center"><a href="#funkcje">Funkcje</a> · <a href="#instalacja">Instalacja</a> · <a href="#bezpieczenstwo">Czy to bezpieczne?</a> · <a href="#skroty">Skróty</a> · <a href="#budowanie">Zbuduj samodzielnie</a></p>
+
+<p align="center"><img src="docs/demo.webp" width="100%" alt="Animacja: przychodzi nowa wiadomość, wysyłam odpowiedź, przypinam czat, otwieram i chowam panel informacji"></p>
+
+<p align="center"><sub>Obrazki to ilustracje. Osoby i wiadomości są wymyślone.</sub></p>
 
 > [!IMPORTANT]
 > **Nieoficjalny projekt.** Nie jest związany z firmą Meta ani przez nią wspierany. „Messenger” i „Facebook” to znaki towarowe firmy Meta. Aplikacja pokazuje stronę facebook.com/messages, a Ty logujesz się własnym kontem.
->
-> **Unofficial project.** Not affiliated with or endorsed by Meta. "Messenger" and "Facebook" are trademarks of Meta. The app displays facebook.com/messages and you sign in with your own account.
 
-<h2 id="polski">🇵🇱 Polski</h2>
+<h2 id="funkcje">✨ Funkcje</h2>
 
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/notes.webp" alt="Dwa powiadomienia i ikona aplikacji z liczbą nieprzeczytanych"><h3>🔔 Powiadomienia na Macu</h3><p>Sam wybierasz dźwięk. Ikona pokazuje, ile czatów czeka na przeczytanie.</p></td>
+    <td width="50%" valign="top"><img src="docs/pins.webp" alt="Menu czatu z opcją przypięcia"><h3>📌 Przypinanie czatów</h3><p>Ważne czaty są zawsze na górze. Przypięcia widać tylko na tym Macu.</p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/call.webp" alt="Okno rozmowy wideo"><h3>📞 Rozmowy głosowe i wideo</h3><p>Rozmowa otwiera się w osobnym oknie, więc możesz dalej pisać.</p></td>
+    <td width="50%" valign="top"><img src="docs/lock.webp" alt="Ekran blokady z przyciskiem Touch ID"><h3>🔒 Blokada Touch ID</h3><p>Włącz ją w ustawieniach, a potem zablokujesz czaty skrótem ⌘⇧L.</p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/themes.webp" alt="To samo okno w ciemnym i jasnym wyglądzie"><h3>🌗 Ciemny i jasny wygląd</h3><p>Wybierz jeden na stałe albo ustaw tak jak w systemie.</p></td>
+    <td width="50%" valign="top"><img src="docs/panel.webp" alt="Panel informacji o czacie i skrót Command I"><h3>🧹 Chowany panel informacji</h3><p>Kliknij „i” albo naciśnij ⌘I, żeby go pokazać. Drugi raz go chowa.</p></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📸 Prawdziwe zrzuty ekranu</b></summary>
+<br>
 <p align="center"><img src="docs/welcome.png" width="49%" alt="Ekran powitalny"> <img src="docs/settings.png" width="49%" alt="Ustawienia aplikacji"></p>
+</details>
 
-### Co umie
+<h2 id="instalacja">📦 Instalacja</h2>
 
-- **Same czaty**, bez paska i tablicy Facebooka.
-- **Powiadomienia macOS** z wyborem dźwięku i liczbą nieprzeczytanych na ikonie.
-- **Rozmowy głosowe i wideo** w osobnym oknie.
-- **Przypinanie czatów**: menu „⋯” przy czacie, prawy przycisk albo ⌘⇧P. Facebook nie ma tej funkcji, więc przypięcia widać tylko na tym Macu.
-- **Chowany panel informacji** o czacie: przycisk „i” albo ⌘I.
-- **Blokada Touch ID**, ciemny i jasny wygląd, skróty (⌘K szukaj, ⌘N nowa wiadomość, ⌘1–9 czaty).
+<p align="center"><img src="docs/install-pl.webp" width="100%" alt="Trzy kroki: przeciągnij do Programów, kliknij Gotowe, kliknij Otwórz mimo to"></p>
 
-Aplikacja jest po polsku. Wymaga macOS 13 lub nowszego, działa na Apple silicon i Intel.
-
-### Instalacja
-
-1. Otwórz pobrany plik i przeciągnij aplikację do **Programów** (Applications).
+1. [Pobierz instalator](https://github.com/jsenko24/messenger-mac-free-app/releases/latest/download/Messenger-Mac-Free-App.dmg), otwórz go i przeciągnij aplikację do **Programów** (Applications).
 2. Uruchom ją. macOS ją zatrzyma, bo nie ma płatnego certyfikatu Apple. Kliknij **Gotowe**.
 3. Wejdź w **Ustawienia systemowe → Prywatność i ochrona**, zjedź na dół i kliknij **Otwórz mimo to**.
 
-### Czy to bezpieczne?
+<h2 id="bezpieczenstwo">🛡️ Czy to bezpieczne?</h2>
 
-Nie musisz wierzyć na słowo, wszystko da się sprawdzić:
+<p align="center"><img src="docs/trust-pl.webp" width="100%" alt="Kod, potem budowanie na GitHubie, potem potwierdzenie, potem Twój Mac"></p>
 
-- **Hasło wpisujesz na stronie Facebooka.** Aplikacja go nie odczytuje i nie zapisuje.
-- **Nie ma własnego serwera, statystyk ani reklam.** Łączy się ze stroną Facebooka i adresami, z których ta strona korzysta. Facebook zbiera to samo, co w przeglądarce.
-- **Co czyta ze strony:** listę czatów (nazwy, początek ostatniej wiadomości) i informację, że ktoś dzwoni. Służy to do powiadomień i zostaje na Macu. Kod: [`src/page.js`](src/page.js).
-- **Co zapisuje na Macu:** sesję logowania (jak przeglądarka), ustawienia oraz nazwy i zdjęcia przypiętych czatów, w `~/Library/Application Support/Messenger Mac Free App`.
-- **Kamera, mikrofon i powiadomienia** są dostępne tylko dla stron Facebooka i Messengera, po Twojej zgodzie w macOS. Kod: [`src/main.js`](src/main.js).
-- **Instalator buduje GitHub, nie mój komputer.** Robi to z kodu w tym repozytorium według [`release.yml`](.github/workflows/release.yml) i dołącza podpisane potwierdzenie pochodzenia. Sprawdzisz je narzędziem [GitHub CLI](https://cli.github.com):
+Nie musisz wierzyć na słowo. Kod jest publiczny, a pochodzenie instalatora możesz sprawdzić.
+
+| Pytanie | Odpowiedź |
+|:--|:--|
+| **Czy aplikacja widzi moje hasło?** | Wpisujesz je na stronie Facebooka. Aplikacja go nie odczytuje i nie zapisuje. |
+| **Czy wysyła coś autorowi?** | Nie. Nie ma własnego serwera, statystyk ani reklam. Facebook zbiera to samo, co w przeglądarce. |
+| **Co czyta?** | Listę czatów (nazwy i początek ostatniej wiadomości) oraz informację, że ktoś dzwoni. Służy to do powiadomień i zostaje na Macu. Kod: [`src/page.js`](src/page.js). |
+| **Co zapisuje?** | Sesję logowania, ustawienia oraz nazwy i zdjęcia przypiętych czatów, w `~/Library/Application Support/Messenger Mac Free App`. |
+| **Kto ma dostęp do kamery i mikrofonu?** | Tylko strony Facebooka i Messengera, po Twojej zgodzie w macOS. Kod: [`src/main.js`](src/main.js). |
+| **Kto zbudował instalator?** | GitHub, z kodu w tym repozytorium, według [`release.yml`](.github/workflows/release.yml). |
+
+Pobrany plik sprawdzisz narzędziem [GitHub CLI](https://cli.github.com):
 
 ```sh
 gh attestation verify Messenger-Mac-Free-App.dmg --repo jsenko24/messenger-mac-free-app
 ```
 
-Warto wiedzieć: aplikacja przedstawia się Facebookowi jako zwykła przeglądarka Chrome, żeby strona działała w całości. Gdy Facebook zmieni swoją stronę, część funkcji może przestać działać do czasu poprawki. Aplikacja nie aktualizuje się sama, nowe wersje są w [Releases](../../releases).
+<h2 id="skroty">⌨️ Skróty</h2>
 
-### Zbuduj samodzielnie
+| Klawisze | Co robią | Klawisze | Co robią |
+|:--|:--|:--|:--|
+| <kbd>⌘</kbd> <kbd>K</kbd> | Szukaj | <kbd>⌘</kbd> <kbd>I</kbd> | Pokaż lub schowaj panel informacji |
+| <kbd>⌘</kbd> <kbd>N</kbd> | Nowa wiadomość | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>L</kbd> | Zablokuj teraz |
+| <kbd>⌘</kbd> <kbd>1</kbd> do <kbd>9</kbd> | Przejdź do czatu z listy | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> | Pokaż aplikację |
+| <kbd>⌃</kbd> <kbd>Tab</kbd> | Następny czat | <kbd>⌘</kbd> <kbd>+</kbd> / <kbd>−</kbd> | Rozmiar tekstu |
+| <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>P</kbd> | Przypnij czat | <kbd>⌘</kbd> <kbd>,</kbd> | Ustawienia |
+
+<h2 id="budowanie">🛠️ Zbuduj samodzielnie</h2>
 
 Potrzebujesz [Node.js](https://nodejs.org) 22.12 lub nowszego.
 
@@ -61,23 +96,16 @@ npm run build
 
 Gotowa aplikacja będzie w folderze `dist`.
 
-<h2 id="english">🇬🇧 English</h2>
+<details>
+<summary><b>⚠️ Warto wiedzieć</b></summary>
+<br>
 
-A small Mac app that shows only your Messenger chats, with macOS notifications, an unread badge, calls in their own window, pinned chats (stored on this Mac only), a collapsible info panel, Touch ID lock, and dark and light themes. The interface is in Polish. Requires macOS 13 or later, Apple silicon or Intel.
+- Gdy Facebook zmieni swoją stronę, część funkcji może przestać działać do czasu poprawki.
+- Aplikacja nie aktualizuje się sama. Nowe wersje są w [Releases](../../releases).
+- Przedstawia się Facebookowi jako zwykła przeglądarka Chrome, żeby strona działała w całości.
 
-**Install:** open the .dmg and drag the app to Applications. macOS blocks the first launch because the app has no paid Apple certificate. Click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+</details>
 
-**Is it safe?**
+Coś nie działa? [Zgłoś błąd](../../issues/new). Nie wklejaj prywatnych wiadomości ani nazwisk innych osób.
 
-- You type your password on Facebook's own page. The app does not read or store it.
-- It has no server, analytics or ads of its own. Facebook collects what it would in a browser.
-- It reads the chat list (names and message previews) and incoming call prompts to show notifications. That stays on your Mac.
-- It stores your login session, settings, and the names and photos of pinned chats locally.
-- It identifies itself to Facebook as regular Chrome so the site works in full.
-- GitHub builds the installer from this source and signs a provenance record. Check it with the `gh attestation verify` command above.
-
-**Build it yourself:** `npm ci && npm test && npm run build` (Node.js 22.12 or later).
-
-## Licencja / License
-
-[MIT](LICENSE)
+<p align="center"><sub><a href="LICENSE">Licencja MIT</a></sub></p>
